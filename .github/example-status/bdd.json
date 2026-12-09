@@ -1,0 +1,10 @@
+{
+  "color": "lightgrey",
+  "commit": "9fa8ed598aff8ebcb3065f98dd03061f3749f45e",
+  "example": "bdd",
+  "label": "status",
+  "message": "CI/CD onGoing",
+  "schemaVersion": 1,
+  "status": "CI/CD onGoing",
+  "validated_at": "2026-12-09T20:05:13.303635Z"
+}
